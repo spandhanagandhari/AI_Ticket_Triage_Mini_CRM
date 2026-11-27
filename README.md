@@ -59,8 +59,7 @@ AI_Ticket_Triage_Mini_CRM/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AI_Ticket_Triage_Mini_CRM
+git clone git clone https://github.com/spandhanagandhari/AI_Ticket_Triage_Mini_CRM.git
 ```
 
 ### 2. Create a virtual environment
@@ -144,8 +143,6 @@ The evaluation measures:
 - Category Accuracy
 - Priority Accuracy
 - Overall Accuracy
-
-## Accuracy Evaluation Results
 
 The classification performance was evaluated by comparing AI-generated predictions against manually assigned category and priority labels.
 
