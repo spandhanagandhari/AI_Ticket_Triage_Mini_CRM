@@ -1,0 +1,17 @@
+
+ticket_id,customer_name,issue,manual_category,manual_priority
+T001,Ravi Kumar,GPS tracker is not sending location,connectivity,high
+T002,Anjali Sharma,Device will not power on even after charging,hardware,high
+T003,Arun Reddy,Charged twice for the monthly subscription,billing,high
+T004,Priya Singh,Mobile application crashes whenever I open it,software,medium
+T005,Kiran Rao,GPS device is showing incorrect location,connectivity,high
+T006,Sneha Patel,Device battery is draining very quickly,hardware,medium
+T007,Vikram Das,Unable to log in to my account through the application,software,medium
+T008,Meena Joshi,Payment was deducted but subscription is not activated,billing,high
+T009,Rahul Verma,Device is overheating during normal operation,hardware,high
+T010,Divya Nair,Tracker frequently disconnects from the mobile network,connectivity,medium
+T011,Manoj Kumar,Application screen freezes while viewing reports,software,medium
+T012,Neha Gupta,Requesting a refund for an incorrect subscription charge,billing,medium
+T013,Ajay Rao,Charging port of the tracking device is damaged,hardware,medium
+T014,Suresh Reddy,Device is unable to connect to the GPS network,connectivity,high
+T015,Unknown,It is not working,, 

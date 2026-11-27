@@ -1,0 +1,15 @@
+ticket_id,manual_category,manual_priority,category,priority,status,category_correct,priority_correct,overall_correct
+T001,connectivity,high,connectivity,high,open,True,True,True
+T002,hardware,high,hardware,high,open,True,True,True
+T003,billing,high,billing,high,open,True,True,True
+T004,software,medium,software,medium,open,True,True,True
+T005,connectivity,high,connectivity,high,open,True,True,True
+T006,hardware,medium,hardware,medium,open,True,True,True
+T007,software,medium,software,medium,open,True,True,True
+T008,billing,high,billing,high,open,True,True,True
+T009,hardware,high,hardware,high,open,True,True,True
+T010,connectivity,medium,connectivity,medium,open,True,True,True
+T011,software,medium,software,medium,open,True,True,True
+T012,billing,medium,billing,medium,open,True,True,True
+T013,hardware,medium,hardware,medium,open,True,True,True
+T014,connectivity,high,connectivity,high,open,True,True,True
