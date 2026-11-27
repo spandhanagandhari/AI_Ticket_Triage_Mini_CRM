@@ -188,7 +188,7 @@ The system generates:
 - Introduce user authentication and role-based access.
 - Add advanced reporting and analytics.
 
-## Assessment Summary (5-Line Note)
+## Assessment Summary
 
 1. **Accuracy Result:** Achieved 100% category accuracy, 100% priority accuracy, and 100% overall exact-match accuracy on 14 evaluated tickets.
 2. **Evaluation:** All 14 labelled tickets were correctly classified, with zero incorrect predictions.
